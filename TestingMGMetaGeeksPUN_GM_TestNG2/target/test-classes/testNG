@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+  <groups>
+  <run>
+  <include name="Name"/>
+  <include name="Rename"/>
+  
+  <include name="Hello"/>
+  </run>
+  </groups>
+    <classes>
+      <class name="pack1.tc01"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
